@@ -27,9 +27,9 @@ Production output is generated in `dist/`. Run `npm run preview` for a local pro
 
 ## Public deployment
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys this app to GitHub Pages on pushes to `main`, or through a manual workflow run. In the repository's Settings → Pages, set the build source to **GitHub Actions** before running the deployment. The workflow needs Pages write permission and an OIDC token; it does not require a hosting API key.
+The public website has been taken offline at the user's request. The GitHub Actions workflow in `.github/workflows/deploy.yml` publishes only a 404 page, without the application, scripts, styles, or fonts. Pushes to `main` keep the application offline instead of republishing it. Local development and builds continue to work as documented above.
 
-The deployment build uses `npm run build -- --base=/plant-uptake/` so scripts, fonts, and the favicon work under the repository path. After a successful deployment, the intended public URL is `https://zhangweilan.github.io/plant-uptake/`. This address is not live merely because the workflow file exists: the repository must be pushed, Pages enabled, and the deployment must finish successfully. Publishing a Codex environment snapshot does not deploy this website.
+The repository owner can fully unpublish the GitHub Pages site in Settings → Pages. Do not restore public application deployment without the user's explicit authorization. Publishing a Codex environment snapshot does not deploy this website.
 
 ## Student workflow
 

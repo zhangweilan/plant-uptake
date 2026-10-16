@@ -1,4 +1,4 @@
-name: Deploy RhizoLab to GitHub Pages
+name: Keep the public RhizoLab website offline
 
 on:
   push:
@@ -13,23 +13,28 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
+  remove-public-app:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-      - run: npm ci --no-audit --no-fund
-      - run: npm test
-      - run: npm run build -- --base=/plant-uptake/
+      - name: Prepare an offline site without application files
+        run: |
+          mkdir offline
+          cat > offline/404.html <<'HTML'
+          <!doctype html>
+          <html lang="en">
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta name="robots" content="noindex, nofollow">
+            <title>Site unavailable</title>
+            <h1>This site is unavailable.</h1>
+          </html>
+          HTML
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: offline
 
   deploy:
-    needs: build
+    needs: remove-public-app
     runs-on: ubuntu-latest
     permissions:
       pages: write
