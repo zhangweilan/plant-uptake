@@ -1,0 +1,179 @@
+/* Keep secondary text legible without changing the quiet, botanical palette. */
+@media (min-width: 1051px) {
+  nav button {
+    font-size: 12px;
+  }
+  .sidebar-caption {
+    font-size: 8px;
+  }
+  .nav-label {
+    font-size: 8px;
+  }
+  .topbar-right,
+  .breadcrumb {
+    font-size: 11px;
+  }
+  .page-intro p {
+    font-size: 13px;
+  }
+  .eyebrow {
+    font-size: 9px;
+  }
+  .button {
+    font-size: 11px;
+  }
+  .workspace-title {
+    font-size: 9px;
+  }
+  .live-tag,
+  .text-button {
+    font-size: 10px;
+  }
+  .card-heading h2 {
+    font-size: 14px;
+  }
+  .mode-toggle button {
+    font-size: 11px;
+  }
+  .parameter-tabs button {
+    font-size: 10px;
+  }
+  .parameter-subheading {
+    font-size: 8px;
+  }
+  .field-heading label,
+  .select-field > label {
+    font-size: 11px;
+  }
+  .field-heading output {
+    font-size: 11px;
+  }
+  .field-heading output span {
+    font-size: 8px;
+  }
+  .range-ends {
+    font-size: 8px;
+  }
+  .select-wrap select {
+    font-size: 11px;
+  }
+  .speciation {
+    font-size: 10px;
+  }
+  .parameter-hint p {
+    font-size: 10px;
+  }
+  .diagram-legend,
+  .diagram-legend .schematic {
+    font-size: 8px;
+  }
+  .subtle-tag {
+    font-size: 7px;
+  }
+  .barrier > strong {
+    font-size: 11px;
+  }
+  .barrier-share {
+    font-size: 8px;
+  }
+  .barrier-top {
+    font-size: 8px;
+  }
+  .dominant-tag {
+    font-size: 6px;
+  }
+  .accumulation-card .card-heading h2 {
+    font-size: 13px;
+  }
+  .time-toggle button {
+    font-size: 8px;
+  }
+  .chart-legend > button,
+  .chart-legend > span {
+    font-size: 9px;
+  }
+  .chart-footer > span {
+    font-size: 8px;
+  }
+  .chart-footer > button {
+    font-size: 9px;
+  }
+  .insight-eyebrow {
+    font-size: 7px;
+  }
+  .insight-card h3 {
+    font-size: 20px;
+  }
+  .insight-card > p {
+    font-size: 11px;
+  }
+  .insight-stat > span {
+    font-size: 8px;
+  }
+  .insight-card > button {
+    font-size: 10px;
+  }
+  .bottom-note > span,
+  .bottom-note > button {
+    font-size: 8px;
+  }
+  .page-footer {
+    font-size: 11px;
+  }
+  .page-footer i {
+    font-size: 8px;
+  }
+  .page-footer > span:last-child {
+    font-size: 7px;
+  }
+}
+.page-intro p {
+  color: #7b8774;
+}
+.range-ends {
+  color: #87957b;
+}
+.diagram-legend {
+  color: #79876e;
+}
+.diagram-legend .schematic {
+  color: #8c977f;
+}
+.barrier-share {
+  color: #7d8e6f;
+}
+.dominant .barrier-share {
+  color: #a1845f;
+}
+.insight-card > p {
+  color: #728660;
+}
+.insight-stat > span {
+  color: #768a65;
+}
+.chart-footer > span {
+  color: #89977c;
+}
+.bottom-note > span {
+  color: #8c987f;
+}
+.parameter-subheading {
+  color: #8a977f;
+}
+.eyebrow {
+  color: #7d8e72;
+}
+.parameter-hint p {
+  color: #879778;
+}
+.sidebar-bottom p {
+  color: #85917a;
+}
+@media (max-width: 800px) {
+  .sidebar {
+    visibility: hidden;
+  }
+  .sidebar.open {
+    visibility: visible;
+  }
+}
