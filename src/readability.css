@@ -1,4 +1,4 @@
-/* Keep secondary text legible without changing the quiet, botanical palette. */
+/* Use black text on light surfaces; dark buttons, tooltips, and notifications retain white text for contrast. */
 @media (min-width: 1051px) {
   nav button {
     font-size: 12px;
@@ -128,46 +128,46 @@
   }
 }
 .page-intro p {
-  color: #7b8774;
+  color: #000;
 }
 .range-ends {
-  color: #87957b;
+  color: #000;
 }
 .diagram-legend {
-  color: #79876e;
+  color: #000;
 }
 .diagram-legend .schematic {
-  color: #8c977f;
+  color: #000;
 }
 .barrier-share {
-  color: #7d8e6f;
+  color: #000;
 }
 .dominant .barrier-share {
-  color: #a1845f;
+  color: #000;
 }
 .insight-card > p {
-  color: #728660;
+  color: #000;
 }
 .insight-stat > span {
-  color: #768a65;
+  color: #000;
 }
 .chart-footer > span {
-  color: #89977c;
+  color: #000;
 }
 .bottom-note > span {
-  color: #8c987f;
+  color: #000;
 }
 .parameter-subheading {
-  color: #8a977f;
+  color: #000;
 }
 .eyebrow {
-  color: #7d8e72;
+  color: #000;
 }
 .parameter-hint p {
-  color: #879778;
+  color: #000;
 }
 .sidebar-bottom p {
-  color: #85917a;
+  color: #000;
 }
 @media (max-width: 800px) {
   .sidebar {
@@ -176,4 +176,10 @@
   .sidebar.open {
     visibility: visible;
   }
+}
+
+/* SVG labels use fill rather than the CSS text color property. */
+.transport-visual text,
+.chart text {
+  fill: #000;
 }
